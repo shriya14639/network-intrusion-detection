@@ -1,7 +1,6 @@
-streamlit
+streamlit>=1.37
 pandas
-scikit-learn
 plotly
 bcrypt
+reportlab>=4.0
 pytest
-reportlab==4.2.5

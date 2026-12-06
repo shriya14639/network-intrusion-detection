@@ -1,3 +1,9 @@
-venv/
 __pycache__/
-*.db
+*.pyc
+.venv/
+venv/
+data/nids.db
+data/uploads/*
+!data/uploads/.gitkeep
+.streamlit/secrets.toml
+.pytest_cache/
